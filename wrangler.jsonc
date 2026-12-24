@@ -1,0 +1,10 @@
+{
+  // Used when the site runs on Cloudflare Workers. Keep the name equal to the
+  // project's name in the Cloudflare dashboard. Cloudflare Pages ignores it.
+  "name": "nido-site",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}

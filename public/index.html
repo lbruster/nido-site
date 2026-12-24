@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nido: run Linux inside your PC</title>
+<meta name="description" content="Install and run Linux in a virtual machine on Windows or an Intel Mac. Pick an ISO, press Start, and go back to a snapshot when something breaks.">
+<!-- Hidden from search engines while Nido is a test version. Remove this line when you launch. -->
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Nido: run Linux inside your PC">
+<meta property="og:description" content="Install and run Linux in a virtual machine on Windows or an Intel Mac. Pick an ISO, press Start, and go back to a snapshot when something breaks.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="icon.png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav aria-label="Main"><a class="brand" href="index.html"><img src="icon.svg" width="24" height="24" alt="">Nido</a>
+<div class="links" id="menu"><a href="#features">Features</a><a href="#install">Install</a><a href="#questions">Questions</a></div>
+<button class="toggle" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button></nav></header>
+<main id="main">
+<div class="wrap hero">
+<h1 class="heading-1">Run Linux inside<br>your PC or Intel Mac</h1>
+<p class="title-2">Nido turns an ISO file into a working virtual machine. Install a system, try things, and go back to a snapshot when something breaks.</p>
+<div class="actions">
+<a class="btn main" data-os="windows" href="downloads/Nido-Windows.exe" download><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M224,144v64a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V144a8,8,0,0,1,16,0v56H208V144a8,8,0,0,1,16,0Zm-101.66,5.66a8,8,0,0,0,11.32,0l40-40a8,8,0,0,0-11.32-11.32L136,124.69V32a8,8,0,0,0-16,0v92.69L93.66,98.34a8,8,0,0,0-11.32,11.32Z"/></svg>Download for Windows</a>
+<a class="btn quiet" data-os="mac" aria-disabled="true"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M224,144v64a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V144a8,8,0,0,1,16,0v56H208V144a8,8,0,0,1,16,0Zm-101.66,5.66a8,8,0,0,0,11.32,0l40-40a8,8,0,0,0-11.32-11.32L136,124.69V32a8,8,0,0,0-16,0v92.69L93.66,98.34a8,8,0,0,0-11.32,11.32Z"/></svg><span>Mac version coming soon</span></a>
+</div>
+<p class="caption-2">Test version <span data-version></span>. 4 MB. Windows 10 or 11, 64 bit. Needs QEMU, which is free.</p>
+<figure class="shot"><div>Nido</div><img src="screenshot.webp" width="1600" height="1088" alt="Nido with an Ubuntu Server machine running. The preview shows its terminal, above the ISO and hardware settings."></figure>
+</div>
+<section id="features"><div class="wrap two reveal"><h2 class="heading-3">Try a system without risking yours</h2><ul class="features">
+<li><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm39.2,96a39.77,39.77,0,0,0-5.84-14l34.23-34.24a87.54,87.54,0,0,1,20,48.28ZM152,128a24,24,0,1,1-24-24A24,24,0,0,1,152,128Zm-24,88A88,88,0,1,1,184.28,60.4L150,94.64A40,40,0,1,0,167.2,136h48.43A88.11,88.11,0,0,1,128,216Z"/></svg><h3 class="heading-6">Install from any ISO</h3><p>Pick the file, give the machine a name and press Start. Nido starts from the disk once the system is installed.</p></li>
+<li><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M208,56H180.28L166.65,35.56A8,8,0,0,0,160,32H96a8,8,0,0,0-6.65,3.56L75.71,56H48A24,24,0,0,0,24,80V192a24,24,0,0,0,24,24H208a24,24,0,0,0,24-24V80A24,24,0,0,0,208,56Zm8,136a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V80a8,8,0,0,1,8-8H80a8,8,0,0,0,6.66-3.56L100.28,48h55.43l13.63,20.44A8,8,0,0,0,176,72h32a8,8,0,0,1,8,8ZM176,96v24a8,8,0,0,1-8,8H144a8,8,0,0,1,0-16h5.15a32.12,32.12,0,0,0-40.34-1.61A8,8,0,0,1,99.19,97.6,48.21,48.21,0,0,1,160,100.23V96a8,8,0,0,1,16,0Zm-17.61,59.2a8,8,0,0,1-1.58,11.2A48.21,48.21,0,0,1,96,163.77V168a8,8,0,0,1-16,0V144a8,8,0,0,1,8-8h24a8,8,0,0,1,0,16h-5.15a32.12,32.12,0,0,0,40.34,1.61A8,8,0,0,1,158.39,155.2Z"/></svg><h3 class="heading-6">Undo big mistakes</h3><p>Take a snapshot before you change something. If it goes wrong, go back to how the disk was.</p></li>
+<li><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M224,48H32A16,16,0,0,0,16,64V192a16,16,0,0,0,16,16H224a16,16,0,0,0,16-16V64A16,16,0,0,0,224,48Zm0,144H32V64H224V192Zm-16-64a8,8,0,0,1-8,8H56a8,8,0,0,1,0-16H200A8,8,0,0,1,208,128Zm0-32a8,8,0,0,1-8,8H56a8,8,0,0,1,0-16H200A8,8,0,0,1,208,96ZM72,160a8,8,0,0,1-8,8H56a8,8,0,0,1,0-16h8A8,8,0,0,1,72,160Zm96,0a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,160Zm40,0a8,8,0,0,1-8,8h-8a8,8,0,0,1,0-16h8A8,8,0,0,1,208,160Z"/></svg><h3 class="heading-6">Use what is on your desk</h3><p>Your keyboard, mouse, speakers and internet connection work inside the machine.</p></li>
+<li><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M208,136H48a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V152A16,16,0,0,0,208,136Zm0,64H48V152H208v48Zm0-160H48A16,16,0,0,0,32,56v48a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V56A16,16,0,0,0,208,40Zm0,64H48V56H208v48ZM192,80a12,12,0,1,1-12-12A12,12,0,0,1,192,80Zm0,96a12,12,0,1,1-12-12A12,12,0,0,1,192,176Z"/></svg><h3 class="heading-6">Bring your VirtualBox disk</h3><p>Copy a VDI, VMDK, VHD or VHDX file into a new machine. The original stays as it was.</p></li>
+</ul></div></section>
+<section id="install"><div class="wrap two reveal"><div><h2 class="heading-3">Install it</h2></div><div>
+<div class="tabs" role="tablist" aria-label="Your computer"><button role="tab" id="t-windows" aria-controls="p-windows" aria-selected="true">Windows</button><button role="tab" id="t-mac" aria-controls="p-mac" aria-selected="false" tabindex="-1">Intel Mac</button></div>
+<div id="p-windows" role="tabpanel" aria-labelledby="t-windows"><ol class="steps">
+<li><div><h3 class="heading-6">Open Nido</h3><p>Download the file and open it. There is nothing to install. If Windows shows a warning, choose <b>More info</b>, then <b>Run anyway</b>.</p></div></li>
+<li><div><h3 class="heading-6">Add QEMU</h3><p>Nido tells you if it is missing. Choose <b>Install with winget</b>, wait for it to end, then choose <b>Check again</b>. This is the slowest step.</p></div></li>
+<li><div><h3 class="heading-6">Turn on acceleration</h3><p>If Nido says machines will run slowly, choose <b>Turn it on</b> and restart the PC.</p></div></li>
+<li><div><h3 class="heading-6">Create your machine</h3><p>Choose <b>New machine</b>, pick the ISO of the system you want, then <b>Create</b> and <b>Start</b>. You can get an ISO from <a href="https://ubuntu.com/download/desktop">Ubuntu</a> or <a href="https://linuxmint.com/download.php">Linux Mint</a>.</p></div></li>
+</ol></div>
+<div id="p-mac" role="tabpanel" aria-labelledby="t-mac" hidden><ol class="steps">
+<li><div><h3 class="heading-6">Install MacPorts</h3><p>Download the installer for your macOS version from <a href="https://www.macports.org/install.php">macports.org</a> and run it. It provides QEMU for Intel Macs.</p></div></li>
+<li><div><h3 class="heading-6">Add QEMU</h3><p>Open a new Terminal window and run this. It can take a while.</p><div class="cmd"><code>sudo /opt/local/bin/port install qemu</code><button type="button" data-copy>Copy</button></div></div></li>
+<li><div><h3 class="heading-6">Open Nido</h3><p>Download the Mac file, open it, and drag Nido to Applications. If macOS blocks it, go to <b>System Settings</b>, <b>Privacy &amp; Security</b>, and choose <b>Open Anyway</b>.</p></div></li>
+<li><div><h3 class="heading-6">Create your machine</h3><p>Choose <b>New machine</b>, pick an ISO for Intel and AMD computers, then <b>Create</b> and <b>Start</b>.</p></div></li>
+</ol></div></div></div></section>
+<div class="wrap tagline"><p class="heading-3"><span>A</span> <span>whole</span> <span>computer</span> <span>inside</span> <span>yours.</span> <span>Install</span> <span>it,</span> <span>break</span> <span>it,</span> <span>go</span> <span>back</span> <span>to</span> <span>yesterday.</span> <span>Your</span> <span>own</span> <span>files</span> <span>stay</span> <span>where</span> <span>they</span> <span>are.</span></p></div>
+<section><div class="wrap"><div class="limits reveal"><h2 class="heading-6">What to expect from a test version</h2><ul>
+<li>It is new, so keep copies of anything important inside a machine.</li>
+<li>Webcams, USB drives and other USB devices need extra setup and may not work.</li>
+<li>Sharing the clipboard or folders with your PC is not ready yet.</li>
+<li>The microphone does not work inside machines on a Mac.</li></ul></div></div></section>
+<section id="questions"><div class="wrap two reveal"><h2 class="heading-3">Questions</h2><div>
+<details><summary>Why does Windows warn me about the file?<svg viewBox="0 0 256 256" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary><p>This test version is not signed yet, so Windows does not know who made it. Choose <b>More info</b>, then <b>Run anyway</b>, but only if you got this link from someone you trust. You can also compare the SHA 256 code at the bottom of this page.</p></details>
+<details><summary>What is QEMU and why do I need it?<svg viewBox="0 0 256 256" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary><p>QEMU is the free engine that runs the machines. Nido is the app around it. They install separately for now.</p></details>
+<details><summary>Will it change my PC?<svg viewBox="0 0 256 256" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary><p>Nido itself is one file. For good speed on Windows it asks you to turn on the Windows Hypervisor Platform feature and restart. VirtualBox still works with that feature on, but it may run slower. You can turn the feature off again.</p></details>
+<details><summary>Does it work on a Mac with an Apple chip?<svg viewBox="0 0 256 256" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary><p>Not well. Nido runs systems made for Intel and AMD processors, and Apple chips run those very slowly. Use an Intel Mac.</p></details>
+<details><summary>Can I install Windows 11 in it?<svg viewBox="0 0 256 256" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary><p>Not yet. Windows 11 asks for a security chip called TPM, which Nido does not provide so far.</p></details>
+<details><summary>How do I remove it?<svg viewBox="0 0 256 256" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary><p>Delete the Nido app and the <b>Nido VMs</b> folder inside your user folder. That folder holds your machines, so keep it if you want them later. QEMU has its own uninstaller on Windows. On a Mac, run <code>sudo /opt/local/bin/port uninstall qemu</code>.</p></details>
+<details><summary>Something failed. What should I send?<svg viewBox="0 0 256 256" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary><p>Tell the person who shared this page what you did, with a screenshot of the message. The file <b>engine.log</b>, inside the machine's folder in Nido VMs, usually shows the reason.</p></details>
+</div></div></section>
+<div class="wrap"><div class="final reveal"><h2 class="heading-3">Your first machine is one ISO away</h2>
+<div class="actions">
+<a class="btn main" data-os="windows" href="downloads/Nido-Windows.exe" download><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M224,144v64a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V144a8,8,0,0,1,16,0v56H208V144a8,8,0,0,1,16,0Zm-101.66,5.66a8,8,0,0,0,11.32,0l40-40a8,8,0,0,0-11.32-11.32L136,124.69V32a8,8,0,0,0-16,0v92.69L93.66,98.34a8,8,0,0,0-11.32,11.32Z"/></svg>Download for Windows</a>
+<a class="btn quiet" data-os="mac" aria-disabled="true"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M224,144v64a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V144a8,8,0,0,1,16,0v56H208V144a8,8,0,0,1,16,0Zm-101.66,5.66a8,8,0,0,0,11.32,0l40-40a8,8,0,0,0-11.32-11.32L136,124.69V32a8,8,0,0,0-16,0v92.69L93.66,98.34a8,8,0,0,0-11.32,11.32Z"/></svg><span>Mac version coming soon</span></a>
+</div>
+<p class="caption-2">The test version costs nothing. Delete one file to remove the app.</p></div></div>
+</main>
+<footer class="wrap caption-2"><span>Nido <span data-version></span></span><a href="legal.html">Privacy and terms</a><span class="sha">SHA 256 for Windows: <span data-sha></span></span></footer>
+<script src="release.js"></script><script src="page.js"></script>
+</body></html>
